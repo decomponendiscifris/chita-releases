@@ -4,6 +4,24 @@
     <title>Chita</title>
     <language>en</language>
     <item>
+      <title>Chita 0.2.0</title>
+      <pubDate>Thu, 17 Dec 2026 14:03:52 -0000</pubDate>
+      <sparkle:version>550</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/decomponendiscifris/chita-releases/releases/download/v0.2.0/Chita-0.2.0.dmg" type="application/octet-stream" sparkle:edSignature="/BrlVmPSrTYWjePEaB16bJLWIWL5XeokA++rJHWVRhiJMehxgFZlyfnqaDghtdfdPd69SvUukUj1l04xG7IDCQ==" length="22201713"/>
+      <description><![CDATA[
+<p>Settings inside the window, Focus, code in color, a lighter index, and everything the new Git extension needs.</p>
+<h3>New</h3>
+<ul><li><strong>Focus.</strong> View › Enter Focus (⇧⌘↩) puts away the sidebar and the bars and leaves only your files. Rest the pointer at the top of the window to bring them back for a moment; Esc leaves Focus.</li><li><strong>Settings in the window.</strong> ⌘, opens Settings in place of your files, with a search that finds any setting by name.</li><li><strong>Free Up Space</strong> is a place of its own in the sidebar, for every disk or one at a time. It also finds logs, Homebrew's leftovers, what removed apps left behind and apps you don't use. Nothing goes until you choose.</li><li><strong>App updates</strong> are listed together in Applications › Updates, with the version you have and the new one.</li><li><strong>Jump Bar.</strong> A strip beside other apps' Open and Save dialogs takes them to the folders open in Chita. Turn it on in Settings › Finder &amp; macOS.</li><li><strong>Code in color</strong> in previews. Common languages are built in; Chita downloads the others when a file needs them.</li><li><strong>One header for every folder,</strong> with the view, Sort and Filter always in the same place.</li><li><strong>Customize Folder</strong> finds symbols by plain words, and has an Emoji tab.</li></ul>
+<h3>Extensions</h3>
+<ul><li><strong>Ready for Git 0.13.</strong> The next version of the Git extension needs this Chita: changes with their diff beside them, conflicts solved place by place, history, branches, pull requests and issues. It comes to the extension store after this release.</li><li><strong>You decide what they reach.</strong> Chita asks before an extension connects to a site, and before a repository's own programs run. Settings › Extensions shows what each one may do, and changes it.</li><li><strong>Accounts for GitHub, GitLab, Bitbucket and your own servers,</strong> in Settings › Accounts. Extensions never see your tokens.</li></ul>
+<h3>Better</h3>
+<ul><li>The index takes less memory and opens sooner, and scrolling long lists is smoother.</li><li>Changes made while Chita was closed are all found when it opens again, and new ones show without waiting for them.</li><li>The window no longer freezes behind a folder or a disk that doesn't answer, and Chita quits at once.</li><li>The sidebar no longer jumps when its whole list fits.</li><li>VoiceOver says more of what's on screen, and translations were corrected throughout.</li></ul>
+]]></description>
+    </item>
+    <item>
       <title>Chita 0.1.0</title>
       <pubDate>Mon, 16 Nov 2026 22:09:42 -0000</pubDate>
       <sparkle:version>336</sparkle:version>
